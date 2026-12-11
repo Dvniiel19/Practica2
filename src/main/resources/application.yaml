@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: practica2
+  datasource:
+    url: jdbc:postgresql://localhost:5433/demo
+    username: demo
+    password: demo
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+server:
+  port: 8081
